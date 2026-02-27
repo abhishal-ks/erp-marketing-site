@@ -1,6 +1,15 @@
-This is a [Next.js](https://nextjs.org) project bootstrapped with [`create-next-app`](https://nextjs.org/docs/app/api-reference/cli/create-next-app).
+Marketing website for the YourERP school ERP platform.
+
+This project is built with [Next.js](https://nextjs.org), TypeScript and Tailwind CSS.
 
 ## Getting Started
+
+```bash
+npm install
+npm run dev
+```
+
+
 
 First, run the development server:
 
